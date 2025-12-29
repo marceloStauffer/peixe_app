@@ -30,12 +30,16 @@ function renderizarCards(dados) {
     for (let dado of dados) {
         let article = document.createElement("article");
         article.classList.add("card");
+
+        let imagem = dado.foto ? `<img src="${dado.foto}" alt="${dado.nomePopular}">` : "";
+
         article.innerHTML = `
         <h2>${dado.nomePopular}</h2>
         <p>${dado.nomeCientifico}</p>
         <p>${dado.origem}</p>
+        <p>${imagem}</p>
         <a href="${dado.link}" target="_blank">Saiba mais</a>
-        `
+        `  
 
         cardContainer.appendChild(article);
     }

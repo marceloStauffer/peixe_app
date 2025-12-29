@@ -168,7 +168,7 @@ article a:hover {
     display: flex; /* Habilita o layout flexbox */
     flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
     justify-content: center; /* Centraliza os itens horizontalmente */
-    gap: 15px; /* Espaçamento entre os links */
+    gap: 35px; /* Espaçamento entre os links */
 }
 
 .footer-links a {
